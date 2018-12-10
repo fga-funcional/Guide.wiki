@@ -1,0 +1,1 @@
+[Relatório](https://github.com/fga-funcional/Guide/wiki/Relat%C3%B3rio)
