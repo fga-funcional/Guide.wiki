@@ -10,7 +10,7 @@ RELATORIO
     Union Types, application.
 
   - Rotas? Tasks e Subscribers em Elm?
-    Não consegui adicionar rotas, embora tenha um arquivo `Routes.elm`
+    Não consegui adicionar rotas, embora tenha um arquivo `Routing.elm`
     contendo a tentativa.
     Sim, adicionei tasks e subscribers.
 
