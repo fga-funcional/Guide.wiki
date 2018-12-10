@@ -2,7 +2,7 @@ RELATORIO
 
 **Aluno: Júlio Xavier - 14/0024140**
 
-## Desenvolvimento técnico  (3,0 pts)
+## Desenvolvimento técnico
   - Algum mecanismo de persistência?
     Não
 
@@ -20,7 +20,7 @@ RELATORIO
   - Instanciou alguma classe explicitamente em Haskell?
   Não
 
-## Qualidade do Produto  (3,0 pts)
+## Qualidade do Produto
    - Ignorando a aparência, implementa recursos básicos esperados?
    Sim, a proposta principal do projeto seria ter um guide/tutorial
    em Markdown com N páginas, e isso é possível. Ainda foi feito um extra,
@@ -42,7 +42,7 @@ RELATORIO
    A parte do tutorial é possível utilizar em produção, mas para a integração de ambas as features
    ainda precisaríamos de rotas.
 
-## Integração front + back   (2,5 pts)
+## Integração front + back
   - Front usa backend como mecanismo de persistência?
   Não, as informações estão hardcoded no backend.
 
@@ -52,7 +52,7 @@ RELATORIO
   - Consegue rodar mais de uma instâcia (discriminada por URL, por exemplo)
   Sim.
    
-## Método  (1,5 pts)
+## Método
    - Possui sistema de build?
    Sim, foi utilizado Docker tanto no front quanto no back.
 
