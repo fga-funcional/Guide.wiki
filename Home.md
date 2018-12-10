@@ -49,7 +49,7 @@ Não, as informações estão hardcoded no backend.
 #### Conseguiu conectar os dois sistemas adequadamente?
 Sim, o front carrega as informações do backend.
 
-#### Consegue rodar mais de uma instâcia (discriminada por URL, por exemplo)
+#### Consegue rodar mais de uma instância (discriminada por URL, por exemplo)
 Sim.
  
 ## Método
